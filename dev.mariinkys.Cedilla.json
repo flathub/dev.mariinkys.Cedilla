@@ -47,8 +47,8 @@
         {
           "type": "git",
           "url": "https://github.com/mariinkys/cedilla.git",
-          "tag": "0.1.15",
-          "commit": "4c27462f498cf2c86c8412b6365ee6cb95922d3f"
+          "tag": "0.1.16",
+          "commit": "1889ee0e70a36f93cd7c4aa8bf5ce9310da14efe"
         },
         "cargo-sources.json"
       ]
